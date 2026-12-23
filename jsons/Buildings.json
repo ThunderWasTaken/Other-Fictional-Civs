@@ -15,7 +15,7 @@
 	{
 		"name": "Pony Cottage",
 		"replaces": "Stable",
-		"uniqueTo": "Mali",
+		"uniqueTo": "Equestria",
         "food": 1,
 		"hurryCostModifier": 25,
 		"uniques": ["[+10]% Production when constructing [Mounted] units [in this city]",
