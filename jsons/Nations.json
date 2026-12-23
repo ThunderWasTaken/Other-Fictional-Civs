@@ -1,33 +1,29 @@
 [
 	{
-		"name": "Norway",
-		"leaderName": "Harald Fairhair",
-		"adjective": ["Norwegian"],
-		"startBias": ["Tundra"],
-		"personality": "Harald Fairhair",
+		"name": "Fairfax Industries",
+		"leaderName": "Maximillian Fairfax",
+		"adjective": ["Fairfax"],
+		"startBias": ["Hill"],
+		"personality": "Maximillian Fairfax",
 		"preferredVictoryType": "Domination",
 
-		"startIntroPart1": "Harald Fairhair, first king of Norway. While your biography is blurry and lacks a reliable source, it is well known that you unified the many aggressive petty kingdoms of Norway into one sovereign entity as the Kingdom of Norway. Oh, Harald, with the threat rising in the horizon, your people needs you once more. Can you unite your people once more? Can you drive invaders only to invade them yourself? Can you build a civilization that will stand the test of time?",
+		"startIntroPart1": "Maximillian Fairfax, CEO of Fairfax Industries. You inherited the conglomerate from your father, continuing its specialization in occult weaponry. Under your leadership, Fairfax Industries remained as a dominant force in the market, with you recruiting Maggie McGinnis after she made a machine that refined souls at age 15. However, your relationship with your child and heir, Arin Fairfax, soured quickly after for an unknown reason (alongside no concrete evidence of) you ordering his assassination. Oh, Maximilian. It is time to maximize your profits once more. Can you create technology that can win every battle you'll enter? Can you make record-high profits that ascend your conglomerate into a great power in the world? Can you build a civilization that will stand the test of time?",
 
-		"declaringWar": "We have landed on their shores! Strike fear into their hearts! RAHHH!!",
-		"attacked": "We will warm ourselves with the skin of your soldiers.",
-		"defeated": "Urk... You have defeated me... I applaud you for your skills.",
-		"introduction": "Ye who stands before the King of Norway, are you friend or foe? You wouldn't want to be the latter!",
+		"declaringWar": "Our interests are... No longer aligned.",
+		"attacked": "Hoho! You've made yourself a very powerful enemy, friend.",
+		"defeated": "Expect a visit tonight, you wretched fool!",
+		"introduction": "Fairfax Industries is open for mercantilism.",
 
-		"neutralHello": "Hello!",
-		"hateHello": "Come to get pillaged?",
+		"neutralHello": "Welcome.",
+		"hateHello": "Our prices have gone up due to... Political concerns.",
 
-		"tradeRequest": "Us vikings try to be self sufficient, but it doesn't hurt to have some trade!",
+		"tradeRequest": "Fairfax Industries provides the best deals for everyone involved!",
 
-		"outerColor": [186, 12, 47],
-		"innerColor": [0, 32, 91],
-		"favoredReligion": "Paganism",
-		"uniqueName": "Vikings of the Cold North",
+		"outerColor": [15, 8, 0],
+		"innerColor": [157, 141, 112],
+		"uniqueName": "All's Fair!",
 		"uniques":["Earn [10]% of killed [Water] unit's [Cost] as [Gold]", "May buy [Water] units with [Faith] [in all cities]", "[+20]% Strength <when fighting in [Coast] tiles> <for [Water] units>"]
-		"cities":["Oslo","Bergen","Stavanger","Trondheim","Drammen","Fredrikstad","Skien","Kristiansand","Tonsberg","Alesund",
-			"Moss","Sandefjord","Haugesund","Arendal","Bodo","Tromso","Hamar","Gjovik","Larvik","Halden",
-			"Askoy","Jessheim","Kongsberg","Molde","Ski","Harstad","Lillehammer","Horten","Korsvik","Mo i Rana","Tromsdalen",
-			"Honefoss","Alta","Elverum","Raholt","Askim", "Osoyro","Leirvik","Grimstad","Narvik","Venessla","Drobak"]
+		"cities":["Fairfax Manor","Fairfax Plaza","Fairfax Factories","Yellow Lane","Cadenza","ETS Base","Porky Smokey Factory","Vermicide Facility","Fairfax Book Factory"]
 	},
         {
 		"name": "Mali",
@@ -51,7 +47,6 @@
 
 		"outerColor": [252, 233, 76],
 		"innerColor": [121, 110, 0],
-		"favoredReligion": "Islam",
 		"uniqueName": "Treasures of the Sahara",
 		"uniques":["[+1 Gold] from [Desert] tiles [in all cities] <starting from the [Classical era]>", "[+100]% [Gold] from every [Gold Ore]", "[+100]% [Gold] from every [Silver]", "[+2 Gold] from each Trade Route"]
 		"cities":["Bamako","Sikasso","Kalabancoro","Koutiala","Segou","Kayes","Kati","Mopti","Niono","Gao",
