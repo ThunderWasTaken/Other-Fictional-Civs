@@ -1,1 +1,27 @@
-placeholder
+[
+	{
+		"name": "Soul Factory",
+		"replaces": "Workshop",
+		"uniqueTo": "Fairfax Industries",
+		"production": 2,
+        "culture": 1,
+        "gold": 1,
+		"uniques": ["[-5]% growth [in this city]"],
+		"specialistSlots": {"Engineer": 1},
+		"hurryCostModifier": 25,
+		"percentStatBonus": {"production": 10},
+		"requiredTech": "Metal Casting"
+	},
+	{
+		"name": "Pony Cottage",
+		"replaces": "Stable",
+		"uniqueTo": "Mali",
+        "food": 1,
+		"hurryCostModifier": 25,
+		"uniques": ["[+10]% Production when constructing [Mounted] units [in this city]",
+			"[+1 Production] from [Cattle] tiles [in this city]",
+			"[+1 Production] from [Horses] tiles [in this city]",
+			"[+1 Production] from [Sheep] tiles [in this city]"],
+		"requiredTech": "Horseback Riding"
+	}
+]
