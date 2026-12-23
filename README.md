@@ -1,4 +1,4 @@
-# Other-Fictional-Civs
+# Other-Fictitious-Civs
 An UnCiv mod adding in civs from various fictional media.
 
 ## Civ List:
