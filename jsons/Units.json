@@ -7,7 +7,7 @@
 		"strength": 75,
 		"cost": 400,
 		"requiredTech": "Ballistics",
-		"uniques": ["[This Unit] takes [25] damage <upon damaging a [Military] unit>"],
+		"uniques": ["[This Unit] takes [25] damage <upon damaging a [Military] unit>", "Ignores terrain cost"],
 		"upgradesTo": "Giant Death Robot",
 		"attackSound": "tankshot"
     	},
