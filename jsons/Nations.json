@@ -22,36 +22,34 @@
 		"outerColor": [15, 8, 0],
 		"innerColor": [157, 141, 112],
 		"uniqueName": "All's Fair!",
-		"uniques":["Earn [10]% of killed [Water] unit's [Cost] as [Gold]", "May buy [Water] units with [Faith] [in all cities]", "[+20]% Strength <when fighting in [Coast] tiles> <for [Water] units>"]
+		"uniques":["[+1 Gold] from all [Science] buildings", "Empire enters a [1]-turn Golden Age <upon discovering [all] technology> <starting from the [Medieval era]>"]
 		"cities":["Fairfax Manor","Fairfax Plaza","Fairfax Factories","Yellow Lane","Cadenza","ETS Base","Porky Smokey Factory","Vermicide Facility","Fairfax Book Factory"]
 	},
         {
-		"name": "Mali",
-		"leaderName": "Mansa Musa",
-		"adjective": ["Malian"],
-		"startBias": ["Gold Ore"],
-		"personality": "Mansa Musa",
-		"preferredVictoryType": "Cultural",
+		"name": "Equestria",
+		"leaderName": "Twilight Sparkle",
+		"adjective": ["Equestrian"],
+		"startBias": ["Plains"],
+		"personality": "Twilight Sparkle",
+		"preferredVictoryType": "Diplomatic",
 
-		"startIntroPart1": "Kanku Musa, Mansa of the Mali Empire, your wealth has impressed those even in the modern age as you are debatably the wealthiest man to ever exist, your taxxing of gold and salt production over many other kingdoms and your trades of luxuries has secured peace and prosperity for your mighty and rich empire. Oh our great Mansa, will you return to your golden throne to lead our civilization back into prosperty? Can you claim back your title as wealthiest man to ever live? Can you build a civilization that will stand the test of time?",
+		"startIntroPart1": "Twilight Sparkle, Ruler of Equestria. You were a legend among many in the world, as with your intellect, loyalty, and friendships you have many times saved the world from a greater evil. Before, you were serving the past co-rulers of Equestria, Princess Celestia and Princess Luna, but after their retirement, you have taken their place as the fair leader of Equestria. Oh, Twilight Sparkle. Equestria yearns for greater days. Can you lead everypony to greatness? Can you make evil realize that they are outmatched by the power of friendship? Can you build a civilization that will stand the test of time?",
 
-		"declaringWar": "You stand no chance against us. O God, grant that I may chastise this foe!",
-		"attacked": "You must be after our gold! Fine! Let us end this false peace!",
-		"defeated": "I suppose the elders were correct... Money can not save you from everything...",
-		"introduction": "Greetings. I am the Lord of Mali, a man much devote and also - thanks be to God - very, very rich. I trust you wish for some gold?",
+		"declaringWar": "Your actions have not gone unnoticed, you must be vanquished!",
+		"attacked": "Even you can be redeemed! Stop this senseless war and listen!",
+		"defeated": "No... We can't lose...",
+		"introduction": "Greetings, I am Twilight Sparkle, it is a true honor to meet with you.",
 
-		"neutralHello": "Greetings!",
-		"hateHello": "What?",
+		"neutralHello": "Hello!",
+		"hateHello": "Have you finally saw the error of your ways?",
 
-		"tradeRequest": "My immense wealth has allowed us to offer you this generous trade!",
+		"tradeRequest": "All wealth must be shared to create true global happiness!",
 
-		"outerColor": [252, 233, 76],
-		"innerColor": [121, 110, 0],
-		"uniqueName": "Treasures of the Sahara",
-		"uniques":["[+1 Gold] from [Desert] tiles [in all cities] <starting from the [Classical era]>", "[+100]% [Gold] from every [Gold Ore]", "[+100]% [Gold] from every [Silver]", "[+2 Gold] from each Trade Route"]
-		"cities":["Bamako","Sikasso","Kalabancoro","Koutiala","Segou","Kayes","Kati","Mopti","Niono","Gao",
-			"San","Koro","Bla","Bougouni","Mande","Baguineda-Camp","Kolondieba","Kolokani","Pelengana","Timbuktu",
-			"Koury","Massigui","Tonka","Kadiolo","Wassoulou-Balle","Kaladougou","Koumantou","Ouelessebougou","Kita","Koulikoro","Nioro",
-			"Djenne","Douentza","Bourem","Kidal","Bandiagara", "Dire","Goundam","Toya","Troungoumbe","Tenenkou","Fatao"]
+		"outerColor": [131, 204, 223],
+		"innerColor": [170, 126, 226],
+		"uniqueName": "Friendship is Magic",
+		"uniques":["Gain [100] [Culture] <upon declaring friendship> <hidden from users>", "Gain [50] [Culture] <upon declaring friendship> <starting from the [Classical era]> <hidden from users>", "Gain [100] [Gold] <upon declaring friendship> <starting from the [Classical era]> <hidden from users>", "Gain [100] [Culture] <upon declaring friendship> <starting from the [Medieval era]> <hidden from users>", "Gain [100] [Gold] <upon declaring friendship> <starting from the [Renaissance era]> <hidden from users>", "Gain [200] [Culture] <upon declaring friendship> <starting from the [Industrial era]> <hidden from users>", "Gain [100] [Gold] <upon declaring friendship> <starting from the [Industrial era]> <hidden from users>", "Comment [Get Culture and Gold everytime you declare a friendship with another Civilization. The Gold and Culture gained scales with era up till the Industrial Era.]"]
+		"cities":["Canterlot","Castle of Friendship","Ponyville","Castle of the Two Sisters","Cloudsdale","Appleloosa","Manehattan","Rockville","Dodge Junction","Rainbow Falls",
+			"Fillydelphia","Las Pegasus","Applewood","Baltimare","Hollow Shades","Tall-Tale","Vanhoover","Breezie","Sire's Hollow","Foalida"]
 	},
 ]
