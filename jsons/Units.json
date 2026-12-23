@@ -1,1 +1,28 @@
-placeholder
+[
+	  {
+		"name": "Chimera Mk1",
+		"unitType": "Gunpowder",
+		"uniqueTo": "Fairfax Industries",
+		"movement": 5,
+		"strength": 75,
+		"cost": 400,
+		"requiredTech": "Ballistics",
+		"uniques": ["[This Unit] takes [25] damage <upon damaging a [Military] unit>"],
+		"upgradesTo": "Giant Death Robot",
+		"attackSound": "tankshot"
+    	},
+	{
+		"name": "EUP Guard",
+		"unitType": "Mounted",
+		"uniqueTo": "Equestria",
+		"replaces": "Pikeman",
+		"movement": 3,
+		"strength": 16,
+		"cost": 90,
+		"requiredTech": "Civil Service",
+		"uniques": ["[+100]% Strength <vs [Mounted] units>"],
+		"upgradesTo": "Lancer",
+		"obsoleteTech": "Metallurgy",
+		"attackSound": "metalhit"
+	}
+]
