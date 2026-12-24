@@ -27,7 +27,7 @@
 	{
 		"name": "Marine Base",
 		"replaces": "Castle",
-		"uniqueTo": "the Marines",
+		"uniqueTo": "The Marines",
 		"cityStrength": 7,
 		"cityHealth": 25,
 		"culture": 1,
