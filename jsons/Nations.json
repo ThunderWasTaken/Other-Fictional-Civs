@@ -52,4 +52,30 @@
 		"cities":["Canterlot","Castle of Friendship","Ponyville","Castle of the Two Sisters","Cloudsdale","Appleloosa","Manehattan","Rockville","Dodge Junction","Rainbow Falls",
 			"Fillydelphia","Las Pegasus","Applewood","Baltimare","Hollow Shades","Tall-Tale","Vanhoover","Breezie","Sire's Hollow","Foalida"]
 	},
+        {
+		"name": "the Marines",
+		"leaderName": "Sakazuki",
+		"adjective": ["Marine"],
+		"startBias": ["Coast"],
+		"personality": "Sakazuki",
+		"preferredVictoryType": "Domination",
+
+		"startIntroPart1": "Sakazuki, Fleet Admiral of the Marines. You were once a great admiral with the nickname Akainu, known for your ruthlesness and belief in absolute justice. Your involvement in the Great Pirate Era as one of the most feared marines earned you quite the notoriety, with your murder of Ace, son of the late Pirate King Gol D Roger, granting you substantial notoriety. Now, you lead the Marines with a price on your head of 5 billion. Oh, Sakazuki. The world has gone into disarray and it is up to you to mold it into place. Can you bring peace to the world with a molten fist? Can you lead the world as the rightous hand of justice? Can you build a civilization that will stand the test of time?",
+
+		"declaringWar": "By the decree of the Marines, you are to be captured or killed!",
+		"attacked": "To make an enemy of us is a grave mistake.",
+		"defeated": "Your actions have put the world into chaos!",
+		"introduction": "From now on, you're under the law of the Marines.",
+
+		"neutralHello": "Do you need something?",
+		"hateHello": "I hope you're here to turn yourself in.",
+
+		"tradeRequest": "In exchange of funding, we protect your waters from piracy of all kind.",
+
+		"outerColor": [255, 255, 255],
+		"innerColor": [41, 99, 168],
+		"uniqueName": "The Grand Navy of the Civilized World",
+		"uniques":["Notified of new Barbarian encampments", "[+100]% Strength <vs [Barbarian] units>"]
+		"cities":["Marine Headquarters","Marineford","Loguetown","G-2 Paradise Base","G-3 Base","Sabaody Base","Shellstown Marine Base","East Blue Headquarters","South Blue Headquarters","West Blue Headquarters"]
+	},
 ]
