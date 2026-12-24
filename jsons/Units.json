@@ -28,7 +28,7 @@
 	{
 		"name": "Vice Admiral",
 		"unitType": "Civilian Water",
-		"uniqueTo": "the Marines",
+		"uniqueTo": "The Marines",
 		"replaces": "Great Admiral",
 		"uniques": [
             "May Paradrop to [{your} {Coastal} {City center}] tiles up to [25] tiles away <in [City center] tiles>",
