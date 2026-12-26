@@ -38,5 +38,15 @@
             "[This Unit] gets a name from the [Admiral] group",
             "Great Person - [War]", "Unbuildable", "Uncapturable"],
 		"movement": 4
+	},
+	{
+		"name": "Garmadon",
+		"unitType": "Armored",
+		"uniqueTo": "The Sons of Garmadon",
+		"movement": 6,
+		"strength": 250,
+		"cost": 3000,
+		"uniques": ["Can move after attacking", "Cannot be hurried", "Ignores terrain cost"],
+		"attackSound": "gdrAttack"
 	}
 ]
