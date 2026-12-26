@@ -40,10 +40,10 @@
 		"uniques": ["Destroyed when the city is captured"]
 	},
 	{
-		"name": "SOG Hidden Base",
+		"name": "Resurrect Garmadon",
 		"uniqueTo": "The Sons of Garmadon",
-		"cost": 50,
+		"cost": 3500,
 		"maintenance": 10,
-		"uniques": ["Unsellable", "Comment [This building is meant to be built or purchased in cities you intend to be captured by the enemy.]"]
+		"uniques": ["Cannot be hurried", "Unsellable", "Comment [Construct this building to summon Garmadon!]"]
 	}
 ]
