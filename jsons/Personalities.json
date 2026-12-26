@@ -87,6 +87,36 @@
           "Freedom": 4,
           "Autocracy": 9,
           "Order": 4
+    }
+  },
+  {
+        "name": "Harumi",
+      "culture": 2,
+      "faith": 2,
+      "food": 2,
+      "gold": 2,
+      "happiness": 2,
+      "production": 9,
+      "science": 2,
+      "military": 9,
+      "aggressive": 9,
+      "declareWar": 9,
+      "commerce": 2,
+      "diplomacy": 2,
+      "loyal": 2,
+      "expansion": 9,
+
+      "priorities": {
+          "Tradition": 2,
+          "Liberty": 9,
+          "Honor": 2,
+          "Commerce": 2,
+          "Patronage": 2,
+          "Piety": 2,
+          "Rationalism": 2,
+          "Freedom": 2,
+          "Autocracy": 2,
+          "Order": 9
       }
   }
 ]
