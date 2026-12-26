@@ -78,4 +78,29 @@
 		"uniques":["Notified of new Barbarian encampments", "[+100]% Strength <vs [Barbarian] units>"]
 		"cities":["Marine Headquarters","Marineford","Loguetown","G-2 Paradise Base","G-3 Base","Sabaody Base","Shellstown Marine Base","East Blue Headquarters","South Blue Headquarters","West Blue Headquarters"]
 	},
+        {
+		"name": "The Sons of Garmadon",
+		"leaderName": "Harumi",
+		"adjective": ["Sons of Garmadon"],
+		"personality": "Harumi",
+		"preferredVictoryType": "Domination",
+
+		"startIntroPart1": "Harumi, Leader of the Sons of Garmadon. You began your path of hatred when your family was killed by the Great Devourer, swearing revenge, you slowly plotted in the background. Adopted by the Emperor and Empress of Ninjago, you became the Jade Princess for a while. As the Green Ninja fell in love with you, you took advantage of his naivety and successfully resurrected the Oni Garmadon. However, you eventually saw the errors of your ways and redeemed yourself as you sacrificed your life to save a family and ensure the cycle does not repeat. Oh, Harumi. The Sons of Garmadon prays for their leader. Can you resurrect a great evil and conquert the world? Can you not let your morals get in the way this time? Can you build a civilization that will stand the test of time?",
+
+		"declaringWar": "The Sons of Garmadon ride to war!",
+		"attacked": "You will die under the ashes of our victory!",
+		"defeated": "NO!",
+		"introduction": "Do not get in our way, for we will be the true leaders of the world!",
+
+		"neutralHello": "What is it?",
+		"hateHello": "Are you here to finally kneel?",
+
+		"tradeRequest": "Everything will soon become ours, but for now, it is not.",
+
+		"outerColor": [200, 0, 200],
+		"innerColor": [255, 255, 255],
+		"uniqueName": "The Dark Emperor",
+		"uniques":["Comment [Summon the Dark Emperor Garmadon by building him!]"]
+		"cities":["Sons of Garmadon Headquarters","Kryptarium Prison","Borg Tower","Sons of Garmadon Base","Oni Outpost","Dark Sanctuary","Oni's Den"]
+	},
 ]
