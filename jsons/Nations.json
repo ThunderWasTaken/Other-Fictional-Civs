@@ -100,7 +100,7 @@
 		"outerColor": [200, 0, 200],
 		"innerColor": [255, 255, 255],
 		"uniqueName": "The Dark Emperor",
-		"uniques":["Comment [Summon the Dark Emperor Garmadon by building him!]"]
+		"uniques":["Comment [Summon the Dark Emperor Garmadon by building him!]", "Free [Garmadon] appears <upon constructing [Resurrect Garmadon]> <hidden from users>"]
 		"cities":["Sons of Garmadon Headquarters","Kryptarium Prison","Borg Tower","Sons of Garmadon Base","Oni Outpost","Dark Sanctuary","Oni's Den"]
 	},
 ]
