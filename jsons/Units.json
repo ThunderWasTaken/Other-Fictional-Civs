@@ -45,8 +45,8 @@
 		"uniqueTo": "The Sons of Garmadon",
 		"movement": 6,
 		"strength": 250,
-		"cost": 3000,
-		"uniques": ["Can move after attacking", "Cannot be hurried", "Ignores terrain cost"],
+		"cost": 9999,
+		"uniques": ["Can move after attacking", "Unbuildable", "Ignores terrain cost"],
 		"attackSound": "gdrAttack"
 	}
 ]
